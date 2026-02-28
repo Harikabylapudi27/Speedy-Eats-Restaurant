@@ -1,0 +1,18 @@
+#harika{
+    background-color: red;
+    height:100px;
+    width:100px;
+}
+#r{
+    display:flex;
+    border: 20px solid black;
+    padding-bottom: 10px;
+    padding: 20px;
+    padding-top: 40px;
+}
+#tulasi{
+    background-color: purple;
+    height:50px;
+    width: 50px;
+    margin: 40px;
+}
